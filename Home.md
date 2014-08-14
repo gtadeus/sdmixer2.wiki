@@ -7,3 +7,4 @@ sdmixer is a tool to process 2D/3D multi-color super-resolution microscopy image
 # File Format
 
 
+![](https://github.com/gtadeus/sdmixer2/master/doc/images/dual_view_SD-dSTORM.jpg)
